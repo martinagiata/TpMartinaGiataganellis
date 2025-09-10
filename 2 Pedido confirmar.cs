@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace TpMartinaGiataganellis
 {
-    public partial class asdasd : Form
+    public partial class _2_Pedido_confirmar : Form
     {
-        public asdasd()
+        public _2_Pedido_confirmar()
         {
             InitializeComponent();
         }

@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace TpMartinaGiataganellis
 {
-    public partial class Reparto : Form
+    public partial class _3_paquetes : Form
     {
-        public Reparto()
+        public _3_paquetes()
         {
             InitializeComponent();
         }
